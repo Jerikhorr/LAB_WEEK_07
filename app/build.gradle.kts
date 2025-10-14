@@ -1,8 +1,12 @@
+// Module-level build file
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
-    alias(libs.plugins.google.android.libraries.mapsplatform.secrets.gradle.plugin)
+    // FIX: Use the new, standard alias
+    alias(libs.plugins.secrets.gradle.plugin)
 }
+
+
 
 android {
     namespace = "com.example.lab_week_07"
